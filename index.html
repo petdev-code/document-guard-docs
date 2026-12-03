@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow, nosnippet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Document Guard — Documentação</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="envoltorio">
+      <a class="marca" href="index.html"><img src="logo.svg" alt="" width="28" height="28">Document Guard<span class="secao-marca">Documentação</span></a>
+      <nav class="navegacao" aria-label="Principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Visão geral</a></li>
+          <li><a href="privacidade.html">Privacidade</a></li>
+          <li><a href="termos.html">Termos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <div class="cabecalho-doc">
+      <div class="envoltorio">
+        <h1>Document Guard</h1>
+        <p class="subtitulo">Ferramenta privada de conferência documental.</p>
+        <p class="resumo">Extensão do Google Chrome de uso interno e não comercial, que ajuda a conferir boletos e notas
+          fiscais recebidos por e-mail. Não é oferecida ao público: não há cadastro, contratação nem download.</p>
+      </div>
+    </div>
+
+    <div class="doc">
+      <div class="envoltorio">
+        <nav class="indice" aria-labelledby="t-indice">
+          <h2 id="t-indice">Nesta página</h2>
+          <ol>
+            <li><a href="#funcionamento">Como funciona</a></li>
+            <li><a href="#resultado">Resultado</a></li>
+            <li><a href="#limitacoes">Limitações</a></li>
+            <li><a href="#site">Este site</a></li>
+          </ol>
+        </nav>
+
+        <article class="texto">
+          <section id="funcionamento" aria-labelledby="t-funcionamento">
+            <h2 id="t-funcionamento">Como funciona</h2>
+            <ol class="etapas">
+              <li><strong>Leitura autorizada do Gmail</strong><span>Com o escopo gmail.readonly, só de leitura, a extensão consulta os e-mails novos da conta que autorizou o acesso.</span></li>
+              <li><strong>Leitura dos anexos no computador</strong><span>Boletos e notas em PDF, XML ou ZIP são lidos na memória do navegador e descartados em seguida.</span></li>
+              <li><strong>Comparação com o cadastro</strong><span>Remetente e CNPJ são comparados com o cadastro de fornecedores mantido pelos próprios usuários.</span></li>
+              <li><strong>Resultado</strong><span>A classificação aparece junto ao e-mail e fica num histórico local, com aviso quando há divergência.</span></li>
+            </ol>
+            <p>Não há servidor próprio: e-mails e documentos não saem do computador, e nada é enviado a serviços de
+              inteligência artificial. A extensão nunca envia, apaga, arquiva ou marca e-mails.</p>
+          </section>
+
+          <section id="resultado" aria-labelledby="t-resultado">
+            <h2 id="t-resultado">Resultado</h2>
+            <dl class="estados">
+              <div>
+                <dt><span class="selo" data-estado="compativel"><svg class="ic" aria-hidden="true"><use href="icones.svg#circle-check"></use></svg>Confere com o cadastro</span></dt>
+                <dd>Remetente e CNPJ correspondem a um fornecedor cadastrado.</dd>
+              </div>
+              <div>
+                <dt><span class="selo" data-estado="conferir"><svg class="ic" aria-hidden="true"><use href="icones.svg#eye"></use></svg>Conferência necessária</span></dt>
+                <dd>Algo não pôde ser confirmado, como uma leitura incompleta ou um remetente fora do cadastro.</dd>
+              </div>
+              <div>
+                <dt><span class="selo" data-estado="divergencia"><svg class="ic" aria-hidden="true"><use href="icones.svg#triangle-alert"></use></svg>Divergência encontrada</span></dt>
+                <dd>Algum dado contradiz o cadastro, como outro beneficiário ou um endereço que imita o do fornecedor.</dd>
+              </div>
+            </dl>
+            <p class="aviso">O resultado é um apoio à conferência. A ferramenta não decide nem autoriza pagamentos.</p>
+          </section>
+
+          <section id="limitacoes" aria-labelledby="t-limitacoes">
+            <h2 id="t-limitacoes">Limitações</h2>
+            <ul>
+              <li>Não confirma a linha digitável nem o código de barras junto ao banco.</li>
+              <li>"Confere com o cadastro" não garante que o documento seja legítimo: se a conta de e-mail de um
+                fornecedor for invadida, um documento alterado ainda pode receber essa classificação.</li>
+              <li>Documentos digitalizados são lidos por reconhecimento de texto, que pode errar; por isso sempre pedem
+                conferência.</li>
+            </ul>
+          </section>
+
+          <section id="site" aria-labelledby="t-site">
+            <h2 id="t-site">Este site</h2>
+            <p>Este site só descreve a ferramenta. Não coleta dados, não usa cookies, scripts ou ferramentas de análise
+              e não dá acesso à ferramenta.</p>
+          </section>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="rodape">
+    <div class="envoltorio">
+      <p>Document Guard. Ferramenta privada, de uso interno e não comercial.</p>
+      <nav aria-label="Rodapé">
+        <ul>
+          <li><a href="privacidade.html">Política de privacidade</a></li>
+          <li><a href="termos.html">Termos de utilização</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

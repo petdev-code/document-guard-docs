@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow, nosnippet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Política de privacidade — Document Guard</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="envoltorio">
+      <a class="marca" href="index.html"><img src="logo.svg" alt="" width="28" height="28">Document Guard<span class="secao-marca">Documentação</span></a>
+      <nav class="navegacao" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Visão geral</a></li>
+          <li><a href="privacidade.html" aria-current="page">Privacidade</a></li>
+          <li><a href="termos.html">Termos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <div class="cabecalho-doc">
+      <div class="envoltorio">
+        <h1>Política de privacidade</h1>
+        <p class="resumo">Como o Document Guard (“a ferramenta”) acessa, usa, guarda e apaga dados. A ferramenta é
+          privada, de uso interno e não comercial, usada apenas por pessoas autorizadas pela organização que a opera.</p>
+        <dl class="ficha">
+          <div><dt>Versão</dt><dd>1.0</dd></div>
+          <div><dt>Data</dt><dd>3 de dezembro de 2026</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="doc">
+      <div class="envoltorio">
+        <nav class="indice" aria-labelledby="t-indice">
+          <h2 id="t-indice">Nesta página</h2>
+          <ol>
+            <li><a href="#dados-acessados">Dados acessados</a></li>
+            <li><a href="#uso">Finalidade</a></li>
+            <li><a href="#armazenamento">Armazenamento e retenção</a></li>
+            <li><a href="#compartilhamento">Compartilhamento</a></li>
+            <li><a href="#controles">Revogação e exclusão</a></li>
+            <li><a href="#uso-limitado">Uso Limitado</a></li>
+            <li><a href="#limitacoes">Limitações</a></li>
+            <li><a href="#responsavel">Responsável e direitos</a></li>
+            <li><a href="#site">Este site</a></li>
+          </ol>
+        </nav>
+
+        <article class="texto">
+          <section id="dados-acessados" aria-labelledby="t-dados">
+            <h2 id="t-dados">Dados acessados</h2>
+            <p>A ferramenta pede ao Google apenas o escopo <strong>gmail.readonly</strong>, só de leitura. Ele é
+              concedido pela própria pessoa, nas telas do Google, e permite ler as mensagens e os anexos da conta
+              autorizada. Dessa leitura, a ferramenta consulta apenas:</p>
+            <ul>
+              <li>o endereço da conta autorizada;</li>
+              <li>identificadores, data e marcadores das mensagens novas;</li>
+              <li>cabeçalhos da mensagem: remetente, endereço de resposta, assunto e o resultado de autenticação
+                registrado pelo Google;</li>
+              <li>nome, tipo e tamanho dos anexos;</li>
+              <li>o conteúdo dos anexos em PDF, XML ou ZIP de e-mails que parecem conter boletos ou notas fiscais.</li>
+            </ul>
+            <p>O corpo dos e-mails não é baixado e links não são abertos. A ferramenta não vê nem guarda a senha da
+              conta Google e não acessa outros serviços do Google.</p>
+          </section>
+
+          <section id="uso" aria-labelledby="t-uso">
+            <h2 id="t-uso">Finalidade</h2>
+            <p>Os dados são usados somente para conferir documentos financeiros recebidos por e-mail: extrair CNPJs,
+              nomes, valores e vencimentos dos documentos, comparar remetente e CNPJ com o cadastro de fornecedores,
+              classificar cada e-mail e avisar quando algo não corresponde.</p>
+            <p>Todo o processamento acontece no computador em que a extensão está instalada, com regras fixas. Não há
+              servidor próprio, e nenhum dado é usado para publicidade, perfil de comportamento ou treinamento de
+              modelos de inteligência artificial.</p>
+          </section>
+
+          <section id="armazenamento" aria-labelledby="t-armazenamento">
+            <h2 id="t-armazenamento">Armazenamento e retenção</h2>
+            <p>O que a ferramenta guarda fica no armazenamento da extensão, no perfil do Chrome do computador. Não há
+              cópia em servidor.</p>
+            <table class="tabela">
+              <thead>
+                <tr><th scope="col">Dado</th><th scope="col">O que inclui</th><th scope="col">Por quanto tempo</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Histórico de verificações</td>
+                  <td data-rotulo="O que inclui">Datas, remetente, endereço de resposta, assunto (até 200 caracteres),
+                    nomes dos anexos, dados extraídos e a classificação de cada e-mail conferido.</td>
+                  <td data-rotulo="Por quanto tempo">90 dias por padrão, ajustável; no máximo 3.000 análises e 2.000
+                    registros de e-mails sem documento.</td>
+                </tr>
+                <tr>
+                  <td>Cadastro de fornecedores</td>
+                  <td data-rotulo="O que inclui">Nomes, CNPJs e endereços de e-mail informados pelos usuários, e o
+                    registro das últimas 500 alterações.</td>
+                  <td data-rotulo="Por quanto tempo">Até ser alterado, excluído ou a extensão ser removida.</td>
+                </tr>
+                <tr>
+                  <td>Conteúdo dos anexos</td>
+                  <td data-rotulo="O que inclui">O arquivo baixado para leitura.</td>
+                  <td data-rotulo="Por quanto tempo">Só na memória, durante a leitura. Não é gravado.</td>
+                </tr>
+                <tr>
+                  <td>Autorização do Google</td>
+                  <td data-rotulo="O que inclui">A credencial de acesso emitida pelo Google.</td>
+                  <td data-rotulo="Por quanto tempo">Guardada pelo próprio Chrome até ser revogada ou expirar.</td>
+                </tr>
+              </tbody>
+            </table>
+            <p>Os usuários podem exportar o histórico e o cadastro em planilha. Arquivos exportados ficam onde forem
+              salvos, fora da ferramenta.</p>
+          </section>
+
+          <section id="compartilhamento" aria-labelledby="t-compartilhamento">
+            <h2 id="t-compartilhamento">Compartilhamento</h2>
+            <p>Os dados obtidos pelas APIs do Google não são vendidos, não são compartilhados com terceiros, não são
+              usados para publicidade e não são usados para treinar modelos de inteligência artificial.</p>
+            <p>A ferramenta se comunica apenas com serviços do Google: a autorização da conta, a API do Gmail e a
+              revogação de acesso. O histórico é visto por quem usa a extensão no computador.</p>
+          </section>
+
+          <section id="controles" aria-labelledby="t-controles">
+            <h2 id="t-controles">Revogação e exclusão</h2>
+            <ul>
+              <li><strong>Desconectar:</strong> na extensão, <strong>Desconectar esta conta</strong> para o
+                monitoramento e pede ao Google a revogação do acesso.</li>
+              <li><strong>Revogar no Google:</strong> o dono da conta pode remover o acesso a qualquer momento em
+                <a href="https://myaccount.google.com/connections" rel="noopener">myaccount.google.com/connections</a>.
+                Depois disso, a ferramenta não consegue mais ler o Gmail.</li>
+              <li><strong>Apagar os dados locais:</strong> o histórico pode ser apagado nas Configurações da extensão, e
+                os fornecedores, na página de fornecedores. Remover a extensão do Chrome apaga todo o armazenamento
+                dela.</li>
+            </ul>
+          </section>
+
+          <section id="uso-limitado" aria-labelledby="t-uso-limitado">
+            <h2 id="t-uso-limitado">Uso Limitado (Limited Use)</h2>
+            <p>O uso e a transferência, para qualquer outro aplicativo, de informações recebidas das APIs do Google pelo
+              Document Guard seguem a
+              <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Política de Dados
+              do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado (Limited Use).</p>
+          </section>
+
+          <section id="limitacoes" aria-labelledby="t-limitacoes">
+            <h2 id="t-limitacoes">Limitações</h2>
+            <p>A ferramenta apoia a conferência, mas não garante que um documento seja legítimo e não confirma dados
+              bancários junto ao banco. Os dados guardados ficam no perfil do Chrome: quem tiver acesso a esse perfil
+              ou ao computador pode vê-los. Nenhuma medida torna o sistema imune a falhas.</p>
+          </section>
+
+          <section id="responsavel" aria-labelledby="t-responsavel">
+            <h2 id="t-responsavel">Responsável e direitos</h2>
+            <p>A organização que opera a ferramenta, para uso interno, é a responsável pelo tratamento desses dados. Os
+              usuários autorizados recebem, na documentação interna da ferramenta, a identificação do responsável e o
+              canal para dúvidas e pedidos sobre dados pessoais.</p>
+            <p>Quem enviou um e-mail conferido pela ferramenta pode pedir confirmação, acesso, correção ou eliminação
+              dos seus dados (LGPD, art. 18) pelos canais de atendimento da organização para a qual enviou a
+              mensagem.</p>
+          </section>
+
+          <section id="site" aria-labelledby="t-site">
+            <h2 id="t-site">Este site</h2>
+            <p>Este site é apenas informativo. Não usa cookies, scripts, formulários ou ferramentas de análise e não
+              coleta dados pessoais. A hospedagem do GitHub pode registrar dados técnicos de acesso, conforme a
+              <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">declaração
+              de privacidade do GitHub</a>.</p>
+            <p>Se esta política mudar, a nova versão será publicada nesta página, com nova data.</p>
+          </section>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="rodape">
+    <div class="envoltorio">
+      <p>Document Guard. Ferramenta privada, de uso interno e não comercial.</p>
+      <nav aria-label="Rodapé">
+        <ul>
+          <li><a href="privacidade.html">Política de privacidade</a></li>
+          <li><a href="termos.html">Termos de utilização</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
