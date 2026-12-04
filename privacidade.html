@@ -34,8 +34,8 @@
         <p class="resumo">Como o Document Guard (“a ferramenta”) acessa, usa, guarda e apaga dados. A ferramenta é
           privada, de uso interno e não comercial, usada apenas por pessoas autorizadas pela organização que a opera.</p>
         <dl class="ficha">
-          <div><dt>Versão</dt><dd>1.0</dd></div>
-          <div><dt>Data</dt><dd>3 de dezembro de 2026</dd></div>
+          <div><dt>Versão</dt><dd>1.1</dd></div>
+          <div><dt>Data</dt><dd>4 de dezembro de 2026</dd></div>
         </dl>
       </div>
     </div>
@@ -54,6 +54,7 @@
             <li><a href="#limitacoes">Limitações</a></li>
             <li><a href="#responsavel">Responsável e direitos</a></li>
             <li><a href="#site">Este site</a></li>
+            <li><a href="#versoes">Versões desta política</a></li>
           </ol>
         </nav>
 
@@ -65,14 +66,24 @@
               autorizada. Dessa leitura, a ferramenta consulta apenas:</p>
             <ul>
               <li>o endereço da conta autorizada;</li>
-              <li>identificadores, data e marcadores das mensagens novas;</li>
-              <li>cabeçalhos da mensagem: remetente, endereço de resposta, assunto e o resultado de autenticação
-                registrado pelo Google;</li>
+              <li>identificadores, data e marcadores das mensagens novas e, quando um usuário pede, também de mensagens
+                anteriores: as de um período escolhido por ele, as da conversa aberta no Gmail ou as que já estão no
+                histórico da ferramenta (reanálise);</li>
+              <li>cabeçalhos da mensagem, como remetente, endereço de resposta e assunto, e os registros de entrega e de
+                autenticação feitos pelo Google, usados para confirmar o remetente;</li>
               <li>nome, tipo e tamanho dos anexos;</li>
-              <li>o conteúdo dos anexos em PDF, XML ou ZIP de e-mails que parecem conter boletos ou notas fiscais.</li>
+              <li>o conteúdo dos anexos em PDF, XML ou ZIP de e-mails que parecem conter boletos, guias ou notas
+                fiscais;</li>
+              <li>somente se a opção <strong>Conferir o texto dos avisos de cobrança</strong> estiver ligada: o texto de
+                e-mails cujo assunto já os identifica como aviso de uma plataforma de cobrança (por exemplo, “cobrança
+                visualizada” ou “pagamento confirmado”).</li>
             </ul>
-            <p>O corpo dos e-mails não é baixado e links não são abertos. A ferramenta não vê nem guarda a senha da
-              conta Google e não acessa outros serviços do Google.</p>
+            <p>Fora essa opção, o corpo dos e-mails não é baixado. A opção vem desligada. Quando ligada, o texto do aviso
+              é lido só na memória do computador, sem abrir links, sem carregar imagens e sem executar nenhum conteúdo do
+              e-mail, apenas para verificar se ele pede um pagamento. O texto é descartado logo depois da conferência e
+              não é gravado: fica guardado só o resultado (“pede pagamento”, “não pede pagamento” ou “inconclusivo”).</p>
+            <p>Links não são abertos. A ferramenta não vê nem guarda a senha da conta Google e não acessa outros
+              serviços do Google.</p>
           </section>
 
           <section id="uso" aria-labelledby="t-uso">
@@ -80,6 +91,12 @@
             <p>Os dados são usados somente para conferir documentos financeiros recebidos por e-mail: extrair CNPJs,
               nomes, valores e vencimentos dos documentos, comparar remetente e CNPJ com o cadastro de fornecedores,
               classificar cada e-mail e avisar quando algo não corresponde.</p>
+            <p>Mensagens anteriores só são lidas a pedido de um usuário ou para atualizar o histórico: depois de uma
+              atualização que muda a leitura dos documentos, com o monitoramento ligado, a ferramenta lê de novo os
+              anexos das mensagens que já estavam no histórico, para corrigir a classificação. Ela não percorre a caixa
+              de entrada inteira.</p>
+            <p>Quando um usuário pede para abrir o e-mail original, a ferramenta abre a conversa no próprio Gmail, numa
+              nova aba. O endereço aberto contém só a conta e o identificador da conversa.</p>
             <p>Todo o processamento acontece no computador em que a extensão está instalada, com regras fixas. Não há
               servidor próprio, e nenhum dado é usado para publicidade, perfil de comportamento ou treinamento de
               modelos de inteligência artificial.</p>
@@ -97,20 +114,58 @@
                 <tr>
                   <td>Histórico de verificações</td>
                   <td data-rotulo="O que inclui">Datas, remetente, endereço de resposta, assunto (até 200 caracteres),
-                    nomes dos anexos, dados extraídos e a classificação de cada e-mail conferido.</td>
+                    nomes dos anexos, dados extraídos, os participantes de cada documento (por exemplo, emitente,
+                    destinatário e transportadora), a classificação de cada e-mail conferido, as mudanças de
+                    classificação depois de uma reanálise e, se a opção estiver ligada, o resultado da conferência do
+                    texto dos avisos (nunca o texto).</td>
                   <td data-rotulo="Por quanto tempo">90 dias por padrão, ajustável; no máximo 3.000 análises e 2.000
                     registros de e-mails sem documento.</td>
                 </tr>
                 <tr>
                   <td>Cadastro de fornecedores</td>
-                  <td data-rotulo="O que inclui">Nomes, CNPJs e endereços de e-mail informados pelos usuários, e o
-                    registro das últimas 500 alterações.</td>
+                  <td data-rotulo="O que inclui">Nomes, CNPJs e endereços de e-mail informados ou confirmados pelos
+                    usuários, e o registro das últimas 500 alterações do cadastro e das configurações, com a origem de
+                    cada uma (digitada, sugerida a partir de um e-mail e confirmada, importada ou restaurada).</td>
                   <td data-rotulo="Por quanto tempo">Até ser alterado, excluído ou a extensão ser removida.</td>
+                </tr>
+                <tr>
+                  <td>Serviços informativos</td>
+                  <td data-rotulo="O que inclui">Nomes e endereços de plataformas que só enviam avisos, e os tipos de
+                    aviso, informados pelos usuários.</td>
+                  <td data-rotulo="Por quanto tempo">Até serem alterados, excluídos ou a extensão ser removida.</td>
+                </tr>
+                <tr>
+                  <td>Avisos dispensados</td>
+                  <td data-rotulo="O que inclui">Data, domínio do remetente e a regra que dispensou o aviso.</td>
+                  <td data-rotulo="Por quanto tempo">O mesmo prazo do histórico.</td>
+                </tr>
+                <tr>
+                  <td>Configurações</td>
+                  <td data-rotulo="O que inclui">CNPJs da organização e as preferências da ferramenta.</td>
+                  <td data-rotulo="Por quanto tempo">Até serem alteradas ou a extensão ser removida.</td>
+                </tr>
+                <tr>
+                  <td>Última conta conectada</td>
+                  <td data-rotulo="O que inclui">O endereço da conta autorizada, para mostrar os indicadores no Gmail
+                    depois de reiniciar o Chrome sem pedir a autorização de novo.</td>
+                  <td data-rotulo="Por quanto tempo">Até “Desconectar esta conta”, que apaga o registro, ou a remoção da
+                    extensão.</td>
+                </tr>
+                <tr>
+                  <td>Análise em andamento</td>
+                  <td data-rotulo="O que inclui">Dados extraídos dos documentos já lidos de um e-mail com vários anexos
+                    e a lista de mensagens de uma verificação pedida pelo usuário (nunca o conteúdo dos arquivos).</td>
+                  <td data-rotulo="Por quanto tempo">Até a análise terminar ou ser interrompida.</td>
                 </tr>
                 <tr>
                   <td>Conteúdo dos anexos</td>
                   <td data-rotulo="O que inclui">O arquivo baixado para leitura.</td>
                   <td data-rotulo="Por quanto tempo">Só na memória, durante a leitura. Não é gravado.</td>
+                </tr>
+                <tr>
+                  <td>Texto dos avisos de cobrança</td>
+                  <td data-rotulo="O que inclui">O texto de um aviso, só com a opção ligada (vem desligada).</td>
+                  <td data-rotulo="Por quanto tempo">Só na memória, durante a conferência. Não é gravado.</td>
                 </tr>
                 <tr>
                   <td>Autorização do Google</td>
@@ -119,8 +174,9 @@
                 </tr>
               </tbody>
             </table>
-            <p>Os usuários podem exportar o histórico e o cadastro em planilha. Arquivos exportados ficam onde forem
-              salvos, fora da ferramenta.</p>
+            <p>Os usuários podem exportar o histórico e o cadastro em planilha, e salvar um arquivo de backup com o
+              cadastro e as configurações (sem histórico e sem a autorização do Google). Arquivos exportados ficam onde
+              forem salvos, fora da ferramenta.</p>
           </section>
 
           <section id="compartilhamento" aria-labelledby="t-compartilhamento">
@@ -128,7 +184,8 @@
             <p>Os dados obtidos pelas APIs do Google não são vendidos, não são compartilhados com terceiros, não são
               usados para publicidade e não são usados para treinar modelos de inteligência artificial.</p>
             <p>A ferramenta se comunica apenas com serviços do Google: a autorização da conta, a API do Gmail e a
-              revogação de acesso. O histórico é visto por quem usa a extensão no computador.</p>
+              revogação de acesso. Quando um usuário pede para abrir o e-mail original, a conversa é aberta no próprio
+              Gmail. O histórico é visto por quem usa a extensão no computador.</p>
           </section>
 
           <section id="controles" aria-labelledby="t-controles">
@@ -158,6 +215,9 @@
             <p>A ferramenta apoia a conferência, mas não garante que um documento seja legítimo e não confirma dados
               bancários junto ao banco. Os dados guardados ficam no perfil do Chrome: quem tiver acesso a esse perfil
               ou ao computador pode vê-los. Nenhuma medida torna o sistema imune a falhas.</p>
+            <p>A conferência do texto dos avisos procura pedidos de pagamento por regras fixas. Um texto escrito de forma
+              incomum pode não ser reconhecido; quando o resultado não é claro, o e-mail continua marcado para
+              conferência.</p>
           </section>
 
           <section id="responsavel" aria-labelledby="t-responsavel">
@@ -177,6 +237,17 @@
               <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">declaração
               de privacidade do GitHub</a>.</p>
             <p>Se esta política mudar, a nova versão será publicada nesta página, com nova data.</p>
+          </section>
+
+          <section id="versoes" aria-labelledby="t-versoes">
+            <h2 id="t-versoes">Versões desta política</h2>
+            <ul>
+              <li><strong>1.1, 4 de dezembro de 2026:</strong> leitura opcional do texto dos avisos de cobrança;
+                leitura de mensagens anteriores a pedido do usuário e reanálise do histórico; abertura do e-mail
+                original; novos dados guardados no computador (serviços informativos, avisos dispensados,
+                configurações, última conta conectada e análise em andamento).</li>
+              <li><strong>1.0, 3 de dezembro de 2026:</strong> primeira versão.</li>
+            </ul>
           </section>
         </article>
       </div>
